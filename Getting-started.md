@@ -3,7 +3,7 @@
 All you need to run RORganize is 
 * Ruby >= 1.9.3 
 * Rails >= 4.0
-* Clone this repo on your server
+* [Clone this repo on your server](https://github.com/nmeylan/RORganize.git)
 
 RORganize start as all rails application and doesn't require any particular configuration.
 
@@ -27,3 +27,27 @@ Run migration script : `rake db:migrate RAILS_ENV="production" `
 
 ## Precompile assets
 `bundle exec rake assets:precompile`
+
+## Start with phusion-passenger
+The easiest way to run RORganize is to use [phusion passenger for apache](http://www.modrails.com/documentation/Users%20guide%20Apache.html) . Follow this previous guide is really simple to set up phusion passenger for apache.
+
+_Phusion Passenger is an application server which can directly integrate into Apache. It is designed to be easy to use, fast, stable and reliable and is used by hundreds of thousands of websites all over the world._
+
+**Here an example of apache virtual host**
+
+	Listen 3000
+	<VirtualHost *:80>
+	ServerName your_host_here : eg: rorganize.example.com
+
+		  # !!! Be sure to point DocumentRoot to 'public'!
+		DocumentRoot /your_path/RORganize/public
+		  <Directory /your_path/RORganize/public>
+			 # This relaxes Apache security settings.
+			 AllowOverride all
+			 # MultiViews must be turned off.
+			 Options -MultiViews
+			 #Add you custom confs here
+		  </Directory>
+	</VirtualHost>
+
+Then when you have done **restart you apache service**.
