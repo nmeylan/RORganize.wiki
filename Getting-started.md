@@ -51,3 +51,9 @@ _Phusion Passenger is an application server which can directly integrate into Ap
 	</VirtualHost>
 
 Then when you have done **restart you apache service**.
+
+## Create an admin account
+For the moment, only administrator can create users accounts.
+Run the following rake task to create an admin accout : 
+
+`rake db:insertion:admin_account RAILS_ENV="production" `. **Remember to change default credentials.**
