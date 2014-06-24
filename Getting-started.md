@@ -26,7 +26,7 @@ configure your _config/database.yml_ file :
 Run migration script : `rake db:migrate RAILS_ENV="production" `
 
 ## Precompile assets
-`bundle exec rake assets:precompile`
+`bundle exec rake assets:precompile RAILS_ENV=production`
 
 ## Start with phusion-passenger
 The easiest way to run RORganize is to use [phusion passenger for apache](http://www.modrails.com/documentation/Users%20guide%20Apache.html) . Follow this previous guide is really simple to set up phusion passenger for apache.
