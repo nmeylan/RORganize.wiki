@@ -57,3 +57,6 @@ For the moment, only administrator can create users accounts.
 Run the following rake task to create an admin accout : 
 
 `rake db:insertion:admin_account RAILS_ENV="production" `. **Remember to change default credentials.**
+
+## Generate default avatar for admin
+`rake user:generate:identicon RAILS_ENV="production" `.
