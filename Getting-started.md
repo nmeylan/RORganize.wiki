@@ -9,7 +9,6 @@ RORganize start as all rails application and doesn't require any particular conf
 
 ## Configure database
 RORganize use MySQL.
-Create a db schema for your RORganize application's database. For example create a schema called **rorganize**
 
 configure your _config/database.yml_ file : 
 
@@ -23,7 +22,7 @@ configure your _config/database.yml_ file :
 	password: your password
 	host: your host address
 
-Run migration script : `rake db:migrate RAILS_ENV="production" `
+Run migration script : `rake db:create db:migrate RAILS_ENV="production" `
 
 ## Precompile assets
 `bundle exec rake assets:precompile RAILS_ENV=production`
@@ -56,7 +55,14 @@ Then when you have done **restart you apache service**.
 For the moment, only administrator can create users accounts.
 Run the following rake task to create an admin accout : 
 
-`rake db:insertion:admin_account RAILS_ENV="production" `. **Remember to change default credentials.**
+`rake db:insertion:admin_account RAILS_ENV="production" `. 
+
+You can now log with the following information : 
+
+* **Login** : administrator
+* **Password** : IAm@dm1n
+
+**Remember to change default credentials after the first connection.**
 
 ## Generate default avatar for admin
 `rake user:generate:identicon RAILS_ENV="production" `.
