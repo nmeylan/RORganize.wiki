@@ -57,12 +57,15 @@ Run the following rake task to create an admin accout :
 
 `rake db:insertion:admin_account RAILS_ENV="production" `. 
 
-You can now log with the following information : 
+Default credentials : 
 
 * **Login** : administrator
 * **Password** : IAm@dm1n
 
-**Remember to change default credentials after the first connection.**
+** :warning: Remember to change default credentials after the first connection.**
 
 ## Generate default avatar for admin
 `rake user:generate:identicon RAILS_ENV="production" `.
+
+## This is the end.
+Now you can log in the application and start configurations.
