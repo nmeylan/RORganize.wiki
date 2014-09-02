@@ -62,7 +62,7 @@ Default credentials :
 * **Login** : administrator
 * **Password** : IAm@dm1n
 
-** :warning: Remember to change default credentials after the first connection.**
+:warning:**Remember to change default credentials after the first connection.**
 
 ## Generate default avatar for admin
 `rake user:generate:identicon RAILS_ENV="production" `.
