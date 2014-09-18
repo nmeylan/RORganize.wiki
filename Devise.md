@@ -4,5 +4,6 @@ In _config/initializers/devise.rb_ :
 >   
 >   #SECRET KEY
 >   config.secret_key = 'generate_astrong_key' # rake secret
+
 >   # Configure the class responsible to send e-mails.
 >    config.mailer = "Devise::Mailer"
