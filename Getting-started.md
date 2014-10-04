@@ -1,11 +1,11 @@
 # Getting started
 
 All you need to run RORganize is 
-* Ruby >= 1.9.3 
-* Rails >= 4.0
-* [Clone this repo on your server](https://github.com/nmeylan/RORganize.git)
+* Ruby >= 2.1
+* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#unix) (for image upload)
+* [Phusion passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation) (for deployment)
 
-RORganize start as all rails application and doesn't require any particular configuration.
+* [Clone this repo on your server](https://github.com/nmeylan/RORganize.git)
 
 ## Configure database
 RORganize use MySQL.
