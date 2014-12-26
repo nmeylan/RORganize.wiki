@@ -9,7 +9,9 @@ Then install the phusion passenger gem for your current ruby version:
 Then compile passenger module for your current ruby version:
 
 `passenger-install-apache2-module`
+
 `Press 1`
+
 `Select Ruby`
 
 This could take a while...
