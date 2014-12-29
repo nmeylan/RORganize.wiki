@@ -35,8 +35,19 @@ Explanation :
   * *:id* this is the client id (id in the html page) of the menu item.
   * *:after* or *:before* options are here to indicated after(or before) which other menu item we place this menu item. The value is the other **menu item's identifier**.
   * *:glyph* the name of the glyph to display for the menu item (see /app/assets/stylesheets/partials/_icons.scss)
-***
 
+***
+Optional : 
+
+`plugin.add_to_always_enabled_modules...`
+
+See the Module API explanations.
+
+
+`Rorganize::ACTION_ICON.merge!({epic_id: 'sword', point_id: 'coin', sprint_id: 'sprint'})`
+
+_ACTION_ICON_ is a CONSTANT that contains all aliases between actions and icons. (this is use for when journals are display, if the epic_id was changed so we display the icon of a Epic...)
+***
 
 #### What is :project_menu ?
 This a is the menu displayed in project context :
