@@ -43,30 +43,21 @@ Optional :
 
 See the [Module API](https://github.com/nmeylan/RORganize/wiki/External-API-Modules) explanations.
 
-
 `Rorganize::ACTION_ICON.merge!({epic_id: 'sword', point_id: 'coin', sprint_id: 'sprint'})`
 
 _ACTION_ICON_ is a CONSTANT that contains all aliases between actions and icons. (this is use for when journals are display, if the epic_id was changed so we display the icon of a Epic...)
-***
 
+***
 #### What is :project_menu ?
 This is the menu displayed in project context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568769/44d4c598-8f63-11e4-91cd-029af9fb2cd2.png)
 
-
-
 ***
-
-
 #### What is :admin_menu ?
 This is the menu displayed in administration context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568767/44b113a0-8f63-11e4-9305-1b3d88c38da1.png)
 
-
-
 ***
-
-
 #### What is :top_menu?
 This is the menu displayed on top of each page, that is selected depending on the context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568768/44ca29e4-8f63-11e4-8ebc-dfbe41d37b91.png)
