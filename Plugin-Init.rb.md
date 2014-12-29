@@ -27,10 +27,14 @@ Explanation :
              {id: 'menu-boards', after: 'roadmaps', glyph: 'scrum'})`
 
 * First parameter, is the menu's name, a *[Symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this should be one of the following, values => **:project_menu**, **:admin_menu**, **:top_menu**
-* Second parameter, is the menu item's name, a *[Symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this is the identifier of the menu item
+* Second parameter, is the menu item's name, a *[Symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this is the **identifier of the menu item**
 * Third parameter, is the menu item label, a String (can be a I18n value)
-* Fourth parameter, is Hash, that contains `{controller: 'boards', action: 'index'}` the name of the controller and the action that will be perform want you will click on the menu item (this a transform into a url afterwards)
-
+* Fourth parameter, is Hash, that contains `{controller: 'boards', action: 'index'}` the name of the controller and the action that will be perform when you will click on the menu item (this a transform into a url afterwards)
+* Fifth parameter, is also a Hash, that contains some options for the menu item 
+ * `{id: 'menu-boards', after: 'roadmaps', glyph: 'scrum'}` :
+  * *:id* this is the client id (id in the html page) of the menu item.
+  * *:after* or *:before* options are here to indicated after(or before) which other menu item we place this menu item. The value is the other **menu item's identifier**.
+  * *:glyph* the name of the glyph to display for the menu item (see /app/assets/stylesheets/partials/_icons.scss)
 ***
 
 
