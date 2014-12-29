@@ -41,7 +41,7 @@ Optional :
 
 `plugin.add_to_always_enabled_modules...`
 
-See the Module API explanations.
+See the [Module API](https://github.com/nmeylan/RORganize/wiki/External-API-Modules) explanations.
 
 
 `Rorganize::ACTION_ICON.merge!({epic_id: 'sword', point_id: 'coin', sprint_id: 'sprint'})`
