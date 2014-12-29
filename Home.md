@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/nmeylan/RORganize/master/app/assets/images/rorganize_logo_3.svg)
+![](https://raw.githubusercontent.com/nmeylan/RORganize/master/app/assets/images/rorganize_logo_3.png)
