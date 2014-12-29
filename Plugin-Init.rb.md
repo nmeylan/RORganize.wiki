@@ -50,7 +50,7 @@ _ACTION_ICON_ is a CONSTANT that contains all aliases between actions and icons.
 ***
 
 #### What is :project_menu ?
-This a is the menu displayed in project context :
+This is the menu displayed in project context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568769/44d4c598-8f63-11e4-91cd-029af9fb2cd2.png)
 
 
@@ -59,7 +59,7 @@ This a is the menu displayed in project context :
 
 
 #### What is :admin_menu ?
-This a is the menu displayed in administration context :
+This is the menu displayed in administration context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568767/44b113a0-8f63-11e4-9305-1b3d88c38da1.png)
 
 
@@ -68,5 +68,5 @@ This a is the menu displayed in administration context :
 
 
 #### What is :top_menu?
-This a is the menu displayed on top of each page, that is selected depending on the context :
+This is the menu displayed on top of each page, that is selected depending on the context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568768/44ca29e4-8f63-11e4-8ebc-dfbe41d37b91.png)
