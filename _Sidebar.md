@@ -1,3 +1,4 @@
 * **[Home](https://github.com/nmeylan/RORganize/wiki)**
 * **[Getting started](https://github.com/nmeylan/RORganize/wiki/Getting-started)**
-* **[Configuration](https://github.com/nmeylan/RORganize/wiki/Configuration)**
+ * **[Devise](https://github.com/nmeylan/RORganize/wiki/Devise)**
+ * **[Email notifications](https://github.com/nmeylan/RORganize/wiki/Notification)**
