@@ -1,3 +1,1 @@
-Welcome to the RORganize wiki. 
-
-- [x] 
+![](https://raw.githubusercontent.com/nmeylan/RORganize/master/app/assets/images/rorganize_logo_3.svg)
