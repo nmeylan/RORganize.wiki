@@ -1,0 +1,14 @@
+#### Optional : 
+if you want to migrate your engine db as you migrate RORganize core app, you should write this :
+
+    module YourEngineName
+      class Engine < ::Rails::Engine
+        initializer :append_migrations do |app|
+          unless app.root.to_s.match root.to_s
+            config.paths["db/migrate"].expanded.each do |expanded_path|
+              app.config.paths["db/migrate"] << expanded_path
+            end
+          end
+        end
+      end
+    end
