@@ -22,17 +22,35 @@
 
 Explanation :
 
-`plugin.menu(:project_menu, :agile_board, 'Agile', {controller: 'boards', action: 'index'}, {id: 'menu-boards', after: 'roadmaps', glyph: 'scrum'})`
+`plugin.menu(:project_menu, :agile_board, 'Agile', 
+             {controller: 'boards', action: 'index'}, 
+             {id: 'menu-boards', after: 'roadmaps', glyph: 'scrum'})`
 
-* First parameter, it the menu's name, a *[symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this should be one of the following, values => **:project_menu**, **:admin_menu**, **:top_menu**
+* First parameter, is the menu's name, a *[Symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this should be one of the following, values => **:project_menu**, **:admin_menu**, **:top_menu**
+* Second parameter, is the menu item's name, a *[Symbol](http://ruby-doc.org/core-2.2.0/Symbol.html)*, this is the identifier of the menu item
+* Third parameter, is the menu item label, a String (can be a I18n value)
+* Fourth parameter, is Hash, that contains `{controller: 'boards', action: 'index'}` the name of the controller and the action that will be perform want you will click on the menu item (this a transform into a url afterwards)
+
+***
+
 
 #### What is :project_menu ?
 This a is the menu displayed in project context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568769/44d4c598-8f63-11e4-91cd-029af9fb2cd2.png)
 
+
+
+***
+
+
 #### What is :admin_menu ?
 This a is the menu displayed in administration context :
 ![](https://cloud.githubusercontent.com/assets/1909074/5568767/44b113a0-8f63-11e4-9305-1b3d88c38da1.png)
+
+
+
+***
+
 
 #### What is :top_menu?
 This a is the menu displayed on top of each page, that is selected depending on the context :
