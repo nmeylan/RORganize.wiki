@@ -5,6 +5,7 @@
  * **[Deployment](https://github.com/nmeylan/RORganize/wiki/Phusion-passenger-configuration-(For-apache2))**
 * **[Plugins](https://github.com/nmeylan/RORganize/wiki/Plugins)**
  * **[Plugin Init.rb](https://github.com/nmeylan/RORganize/wiki/Plugin-Init.rb)**
+ * **[Configure engine.rb](https://github.com/nmeylan/RORganize/wiki/Plugin---configure-your-engine.rb)**
 * **[API](https://github.com/nmeylan/RORganize/wiki/API)**
  * **[Menu](https://github.com/nmeylan/RORganize/wiki/API-Menu)**
  * **[Modules](https://github.com/nmeylan/RORganize/wiki/API-Modules)**
