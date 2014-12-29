@@ -1,5 +1,5 @@
 # Plugins
-RORganize is a flexible application, allow you to add feature without touch the core app, a complete example is the [Agile board plugin](https://github.com/nmeylan/RORganize-Plugin-Agile-Board).
+RORganize is a flexible application, allow you to add feature without touch the core app, a [full sample, with the Agile board plugin](https://github.com/nmeylan/RORganize-Plugin-Agile-Board).
 
 A RORganize plugin is a simple [Rails engine](http://guides.rubyonrails.org/engines.html), that include only **one** specificity, you have to create an *[init.rb](https://github.com/nmeylan/RORganize/wiki/Plugin-Init.rb)* file at the root of your rails engine.
 
