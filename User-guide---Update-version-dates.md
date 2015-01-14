@@ -32,4 +32,4 @@ Here a simple schema :
 
 As you may notified, issue's duration has been changed during the modification. You should be careful when you want to update version's start date or due date.
 
-If you want to manage your task organizations, you should use the "Gantt" chart feature, in edition mode. 
+If you want to manage your task organizations, you should use the ["Gantt" chart feature](https://github.com/nmeylan/RORganize/wiki/User-guide---Plan-your-versions), in edition mode. 
