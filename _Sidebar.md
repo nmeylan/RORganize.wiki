@@ -10,3 +10,5 @@
 * **[API](https://github.com/nmeylan/RORganize/wiki/API)**
  * **[Menu](https://github.com/nmeylan/RORganize/wiki/API-Menu)**
  * **[Modules](https://github.com/nmeylan/RORganize/wiki/API-Modules)**
+* **[User Guide](https://github.com/nmeylan/RORganize/wiki/User-guide)**
+ * **[Update version dates](https://github.com/nmeylan/RORganize/wiki/User-guide---Update-version-dates)**
