@@ -13,7 +13,7 @@ Here simple demo :
 ***
 
 ![](https://cloud.githubusercontent.com/assets/1909074/5744290/c128f93e-9c1f-11e4-901a-af062f1e211e.png)
-**Change the view scale and jump into the edition mode click on_switch to edition_ button.**
+**Change the view scale and jump into the edition mode click on _switch to edition_ button.**
 
 **Here we go! Now you are able to drag and drop issues / versions, make link between issues, etc..**
 
