@@ -18,3 +18,17 @@ All you have to do is to include this following code at the top of your model :
 ## Workflow
 Here a little schema that describe what is happening :
 ![](https://cloud.githubusercontent.com/assets/1909074/5803721/c8c95668-a000-11e4-9be9-16e7e0496878.jpg)
+
+## Who receive notifications?
+There two kinds of recipients :
+* Participants
+* Watchers
+
+#### Participants
+Participants are people who :
+* Is the author of the item (document, issue, whatever)
+* A person who has been @mentioned in a comment or in the description/content of the item
+* A person who comment the item
+
+#### Watchers
+Watchers are people who subscribe to the item, by clicking on the **watch** button of the item, or of the whole project that contained the item.
