@@ -12,5 +12,5 @@ So you have created a new model and want it to produce notifications when you pe
 
 All you have to do is to include this following code at the top of your model :
 
-`include Rorganize::Models::Notifiable`
-`include Rorganize::Models::Watchable`
+    include Rorganize::Models::Notifiable
+    include Rorganize::Models::Watchable
