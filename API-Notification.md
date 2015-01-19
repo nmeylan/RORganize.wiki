@@ -14,3 +14,7 @@ All you have to do is to include this following code at the top of your model :
 
     include Rorganize::Models::Notifiable
     include Rorganize::Models::Watchable
+
+## Workflow
+Here a little schema that describe what is happening :
+![](https://cloud.githubusercontent.com/assets/1909074/5803721/c8c95668-a000-11e4-9be9-16e7e0496878.jpg)
