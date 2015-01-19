@@ -20,7 +20,7 @@ Here a little schema that describe what is happening :
 ![](https://cloud.githubusercontent.com/assets/1909074/5803721/c8c95668-a000-11e4-9be9-16e7e0496878.jpg)
 
 ## Who receive notifications?
-There two kinds of recipients :
+There are two kinds of recipients :
 * Participants
 * Watchers
 
