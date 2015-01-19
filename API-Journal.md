@@ -14,3 +14,7 @@ So you have created a new model and want it to create journal when you perform a
 All you have to do is to include this following code at the top of your model :
 
 `include Rorganize::Models::Journalizable`
+
+## Workflow
+Here a little schema that describe what is happening :
+![](https://cloud.githubusercontent.com/assets/1909074/5803722/c8cfd3b2-a000-11e4-8ed2-77d72df00a96.jpg)
