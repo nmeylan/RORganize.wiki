@@ -26,9 +26,9 @@ There two kinds of recipients :
 
 #### Participants
 Participants are people who :
-* Is the author of the item (document, issue, whatever)
-* A person who has been @mentioned in a comment or in the description/content of the item
-* A person who comment the item
+* Is **the author** of the item (document, issue, whatever)
+* A person who has been **@mentioned** in a comment or in the description/content of the item
+* A person who **leave a comment** to the item
 
 #### Watchers
 Watchers are people who subscribe to the item, by clicking on the **watch** button of the item, or of the whole project that contained the item.
