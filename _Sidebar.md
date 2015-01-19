@@ -8,6 +8,7 @@
  * **[Configure engine.rb](https://github.com/nmeylan/RORganize/wiki/Plugin---configure-your-engine.rb)**
  * **[Configure routes.rb](https://github.com/nmeylan/RORganize/wiki/Mount-your-engine-routes)**
 * **[API](https://github.com/nmeylan/RORganize/wiki/API)**
+ * **[Journal](https://github.com/nmeylan/RORganize/wiki/API-Journal)**
  * **[Menu](https://github.com/nmeylan/RORganize/wiki/API-Menu)**
  * **[Modules](https://github.com/nmeylan/RORganize/wiki/API-Modules)**
 * **[User Guide](https://github.com/nmeylan/RORganize/wiki/User-guide)**
