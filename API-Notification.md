@@ -32,3 +32,10 @@ Participants are people who :
 
 #### Watchers
 Watchers are people who subscribe to the item, by clicking on the **watch** button of the item, or of the whole project that contained the item.
+
+## When does users receive notifications?
+#### Participants
+Participants receive notifications promptly, when they are mentioned, when they participate to a discussion and this one is updated, or when element is an issue, when they are assigned to it.
+
+#### Watchers
+Watchers receive notifications every time a notifiable element is updated or commented.
