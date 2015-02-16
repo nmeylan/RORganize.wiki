@@ -15,7 +15,7 @@ Developers can also develop new feature inside a [Rails engine](http://guides.ru
 
 Users with granted permission can enable or disable those feature for their projects in a click.
 
-In addition, users with granted permission can define roles and set permissions, for each actions, in a click.
+In addition, users with granted permission can define roles and set permissions, for each actions available in the application, in a click.
 
 ## RORganize main feature
 
