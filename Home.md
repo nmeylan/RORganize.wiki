@@ -8,22 +8,29 @@ RORganize is an easy to use project management application. Running on the lates
 
 RORganize is [open source](https://github.com/nmeylan/RORganize) and released under [GNU GPL v3.0](http://choosealicense.com/licenses/gpl-3.0/).
 
-# What can I do with this application?
+## Why RORganize is flexible :
 
-RORganize offers a lots of features. Here are the mains features : 
+RORganize is flexible because it has been design around the concept of modules. Each main feature (issues, documents, wiki, Gantt chart..) is a module.
+Developers can also develop new feature inside a [Rails engine](http://guides.rubyonrails.org/engines.html) without altering the core application, see [wiki page : plugins](https://github.com/nmeylan/RORganize/wiki/Plugins).
 
-*   Bugs and issues tracking.
-*   Easy to use filters system.
+Users with granted permission can enable or disable those feature for their projects in a click.
+
+In addition, users with granted permission can define roles and set permissions, for each actions, in a click.
+
+## RORganize main feature
+
+*   Multi projects support.
+*   Flexible Bugs, issues and tasks tracking.
+*   Flexible and sharable filters.
 *   Enriched text editor (same as [github flavored markdown](https://help.github.com/articles/github-flavored-markdown)).
-*   Filters can be shared.
 *   Flexible permissions and roles management.
 *   Wiki for each project.
-*   Modules management : you can define which feature you want to use for each projects.
+*   Modules management : enable/disable feature for your project in a click.
 *   Clear projects/users activities feed.
 *   Documents upload.
-*   Gantt creation.
-*   Email notifications.
-*   In app notifications.
+*   Gantt chart editor.
+*   Road map
+*   Email/In app notifications.
 *   Flexible core application. It's really easy to make and mount a plugin to the core app.
 *   And more in progress...
 
