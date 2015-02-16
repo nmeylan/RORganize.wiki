@@ -1,1 +1,1 @@
-[RORganize](rorganize.org) 2012 - 2014 by Nicolas Meylan
+[RORganize](rorganize.org) 2012 - 2015 by Nicolas Meylan
