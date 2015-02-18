@@ -12,6 +12,7 @@
  * **[Notification](https://github.com/nmeylan/RORganize/wiki/API-Notification)**
  * **[Menu](https://github.com/nmeylan/RORganize/wiki/API-Menu)**
  * **[Modules](https://github.com/nmeylan/RORganize/wiki/API-Modules)**
+ * **[Permissions](https://github.com/nmeylan/RORganize/wiki/API-Permissions)**
 * **[User Guide](https://github.com/nmeylan/RORganize/wiki/User-guide)**
  * **[Plan your versions](https://github.com/nmeylan/RORganize/wiki/User-guide---Plan-your-versions)**
  * **[Update version dates](https://github.com/nmeylan/RORganize/wiki/User-guide---Update-version-dates)**
