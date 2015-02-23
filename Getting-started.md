@@ -8,12 +8,12 @@ All you need to run RORganize is
 * [Clone this repo on your server](https://github.com/nmeylan/RORganize.git)
 
 ## Configure database
-RORganize use MySQL.
+RORganize supports as well MySQL, Postgresql or SQlite.
 
 configure your _config/database.yml_ file : 
 
 	production:
-	adapter: mysql2
+	adapter: # mysql2, postgresql, sqlite3
 	encoding: utf8
 	reconnect: false
 	database: rorganize
