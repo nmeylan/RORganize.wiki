@@ -69,7 +69,7 @@ In my case rorganize will be installed under **/var/www/RORganize**.
 Assuming this configuration for the following steps.
 
     cd /var/www
-    git clone https://github.com/nmeylan/RORganize #There are no realease yet, so take master version.
+    git clone https://github.com/nmeylan/RORganize #There are no release yet, so take master version.
     cd RORganize/
     touch config/database.yml
     vim config/database.yml
@@ -130,7 +130,7 @@ Then run again `bundle exec rake assets:precompile RAILS_ENV=production`
 **End of errors exception**
 
 ## RORganize configuration
-RORganize come from a default configuration, but you perhaps whant to change this configuration.
+RORganize come from a default configuration, but you perhaps want to change this configuration.
 
 `vim config/initializers/rorganize_initializer.rb `
 
