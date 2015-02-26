@@ -126,7 +126,7 @@ Then edit :
 ## Step 8 : File permissions
 `sudo chmod -R 775 log tmp public/system/`
 
-# Step 9 : Run the application
+## Step 9 : Run the application
 
 Start delayed job (required to send emails, optional otherwise): `RAILS_ENV=production bin/delayed_job start`
 
