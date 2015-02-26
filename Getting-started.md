@@ -1,103 +1,133 @@
 # Getting started
 
-RORganize require those following dependencies :
+Prerequisites :
 * Ruby >= 2.1
-* [ImageMagick](http://www.imagemagick.org/script/binary-releases.php#unix) (for image upload)
-* [Phusion passenger](https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#installation) (for deployment)
+* A dbms (Mysql or Postgresql)
+* Imagemagick
 
-* [Clone this repo on your server](https://github.com/nmeylan/RORganize.git)
+You can find the full step installation guide [here](https://github.com/nmeylan/RORganize/wiki/Full-step-installation)
 
-### Step by step guide
+# Quick RORganize installation
+Assuming you got a dbms installed, you know how to deploy a rails app, and get prerequisites Install.
 
-# Step 0 : Installing Ruby and dependencies
-The first step is to install Ruby!
+## Step 0 : Get rorganize
+In my case rorganize will be installed under **/var/www/RORganize**.
+Assuming this configuration for the following steps.
 
-Find here some useful resources that will helps you to install ruby.
+    cd /var/www
+    git clone https://github.com/nmeylan/RORganize #There are no release yet, so take master version.
+    cd RORganize/
 
-**With a manager**
-* [RVM](http://rvm.io/)
-* [rbenv](https://github.com/sstephenson/rbenv#readme)
+## Step 1 : Configure database
+    touch config/database.yml
+    vim config/database.yml
 
-**From sources**
-* [Ruby lang](https://www.ruby-lang.org/en/documentation/installation/#building-from-source)
+Then copy paste : 
+    
+    production:
+      adapter: mysql2 # Also available mysql2, postgresql, sqlite3
+      encoding: utf8
+      reconnect: false
+      database: rorganize
+      pool: 5
+      username: rorganize
+      password: password
+      host: localhost
 
-## Installing image magick
-Find here a useful [resource](http://www.imagemagick.org/script/binary-releases.php) that will helps you to install ImageMagick.
+## Step 2 : install gems
+Edit Gemfile and remove SQL adapter (_gem mysql2_, _gem pg_, _gem sqlite3_) you wont use : `vim Gemfile`
 
+**Only if you are using mysql as DBMS**
+ 
+    apt-get install libmysqlclient-dev
+    gem install mysql2
 
-***
+**End of mysql exception**
 
-# Step 1 : Get RORganize
-[Download RORganize](https://github.com/nmeylan/RORganize/releases)
+Installing dependencies : `bundle install`
 
-***
+Migrating database : `bundle exec rake db:create db:migrate RAILS_ENV="production"`
 
-# Step 2 : Configuring RORganize
-## Configure database
-RORganize supports as well MySQL, Postgresql or SQlite.
-**TODO : add explanation on how create user with these dbms**
+Create system folder : `mkdir -p public/system/identicons`
 
-configure your _config/database.yml_ file : 
+## Step 3 : Create an admin account
+Run : `bundle exec rake db:insertion:admin_account RAILS_ENV="production"`. 
 
-	production:
-	adapter: # mysql2, postgresql, sqlite3
-	encoding: utf8
-	reconnect: false
-	database: rorganize
-	pool: 5
-	username: your user name
-	password: your password
-	host: your host address
-
-Run migration script : `rake db:create db:migrate RAILS_ENV="production" `
-
-## Create an admin account
-For the moment, only administrator can create users accounts.
-Run the following rake task to create an admin accout : 
-
-`rake db:insertion:admin_account RAILS_ENV="production" `. 
-
-Default credentials : 
+Admin will have these defaults credentials : 
 
 * **Login** : administrator
 * **Password** : IAm@dm1n
 
-:warning:**Remember to change default credentials after the first connection.**
+:warning:**Remember to change default credentials after the first connection (_administration panel => users => click on administrator => click on edit_).**
 
-## Generate default avatar for admin
-`rake user:generate:identicon RAILS_ENV="production" `.
+Run to generate avatars : `bundle exec rake user:generate:identicon RAILS_ENV="production"`.
 
-## Precompile assets
-`bundle exec rake assets:precompile RAILS_ENV=production`
+## Step 4 : Compile assets
+Installing V8 `apt-get install libv8-dev`
 
-***
+Precompile assets : `bundle exec rake assets:precompile RAILS_ENV=production`
 
-# Step 3 : Deploying RORganize
-## Start with phusion-passenger
-The easiest way to run RORganize is to use [phusion passenger for apache](http://www.modrails.com/documentation/Users%20guide%20Apache.html) . Follow this previous guide is really simple to set up phusion passenger for apache.
+**If you get errors when running the previous command** then you should add these line in your Gemfile `vim Gemfile`
 
-_Phusion Passenger is an application server which can directly integrate into Apache. It is designed to be easy to use, fast, stable and reliable and is used by hundreds of thousands of websites all over the world._
+    gem 'execjs'
+    gem 'therubyracer'
 
-**Here an example of apache virtual host**
+Then run `bundle install`
 
-	Listen 3000
-	<VirtualHost *:80>
-	ServerName your_host_here : eg: rorganize.example.com
+Then run again `bundle exec rake assets:precompile RAILS_ENV=production`
 
-		  # !!! Be sure to point DocumentRoot to 'public'!
-		DocumentRoot /your_path/RORganize/public
-		  <Directory /your_path/RORganize/public>
-			 # This relaxes Apache security settings.
-			 AllowOverride all
-			 # MultiViews must be turned off.
-			 Options -MultiViews
-			 #Add you custom confs here
-		  </Directory>
-	</VirtualHost>
+**End of errors exception**
 
-Then when you have done **restart you apache service**.
+## Step 5 : Configure the application
+RORganize come from a default configuration, but you perhaps want to change this configuration.
 
+`vim config/initializers/rorganize_initializer.rb `
 
+Comments should help you to understand what you should put, if you want to change something.
 
-## This is the end.
-Now you can log in the application and start configurations.
+## Step 6 : Devise configuration
+Devise is a flexible authentication solution for Rails based on Warden. [More info](https://github.com/plataformatec/devise)
+
+First generate a strong key : `bundle exec rake secret`. Copy paste the output.
+All you have to do is to create/modify this following file :
+
+`vim config/initializers/devise.rb` : 
+
+    # To modify
+    config.mailer_sender = "no-replay@example.com"   
+    # To modify
+    config.secret_key = 'generate_a_strong_key' # run bundle exec rake secret
+    # To not modify
+    #Configure the class responsible to send e-mails.
+    config.mailer = "Devise::Mailer"
+
+## [Optional] Step 7 : Email notification configuration
+If you have enabled email notification, then you should configure a smtp server.
+
+`vim config/environments/production.rb`
+
+Go down to the "#MAILS" comment.
+Then edit : 
+
+    config.action_mailer.default_url_options = { host: 'your host' }
+    config.action_mailer.default_options = {from: 'your_email'}
+     
+    config.action_mailer.delivery_method = :smtp
+    config.action_mailer.smtp_settings = {
+         address:              'smtp.gmail.com', # set your smtp
+         port:                 587,
+         domain:               'example.com', # set your domain
+         user_name:            '<username>',  # set the user name of the account that will send emails
+         password:             '<password>',  # set the password of the account that will send emails
+         authentication:       'plain',
+         enable_starttls_auto: true  }
+    config.active_support.deprecation = :notice
+
+## Step 8 : File permissions
+`sudo chmod -R 775 log tmp public/system/`
+
+# Step 9 : Run the application
+
+Start delayed job (required to send emails, optional otherwise): `RAILS_ENV=production bin/delayed_job start`
+
+Run RORganize : `touch tmp/restart.txt`
