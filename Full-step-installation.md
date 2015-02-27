@@ -1,5 +1,9 @@
 You will learn how I deployed RORganize in a brand new Debian installation. This is more an example than a guide but can helps you to deploy your application! 
 
+The whole installation phase took me ~40 minutes (depending of your connection bandwidth and your machine performance (for compilation phases)).
+
+The more "tricky" part is the deployment phase, but with this guide you should easily succeed!
+ 
 ## Step 0 : Installing Ruby
 
 ### [Optional] Installing a ruby version manager
@@ -175,7 +179,12 @@ Then edit :
     config.active_support.deprecation = :notice
 
 ## File permissions
-`sudo chmod -R 775 log tmp public/system/`
+You should be careful that the user account running the application must have **write permission** on the following subdirectories:
+- log (application log file production.log)
+- tmp
+- public/system (file upload)
+
+`sudo chmod -R 755 log tmp public/system/`
 
 # Step 4 : Deployment
 The easiest way to run RORganize is to use [phusion passenger for apache](http://www.modrails.com/documentation/Users%20guide%20Apache.html) . Follow this previous guide is really simple to set up phusion passenger for apache.
