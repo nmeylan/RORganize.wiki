@@ -12,6 +12,8 @@ Note : in this guide, Ruby refers to MRI(CRuby), for the moment RORganize wasn't
 # Quick RORganize installation
 Assuming you got a dbms installed, you know how to deploy a rails app, and get prerequisites Install.
 
+It should takes you only 15 minutes, if you are familiar with rails and ruby it should take you even less!
+
 ## Step 0 : Get rorganize
 In my case rorganize will be installed under **/var/www/RORganize**.
 Assuming this configuration for the following steps.
