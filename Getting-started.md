@@ -7,6 +7,8 @@ Prerequisites :
 
 You can find the full step installation guide [here](https://github.com/nmeylan/RORganize/wiki/Full-step-installation)
 
+Note : in this guide, Ruby refers to MRI(CRuby), for the moment RORganize wasn't tested with other implementations as JRuby or Rubinius.
+
 # Quick RORganize installation
 Assuming you got a dbms installed, you know how to deploy a rails app, and get prerequisites Install.
 
@@ -124,7 +126,12 @@ Then edit :
     config.active_support.deprecation = :notice
 
 ## Step 8 : File permissions
-`sudo chmod -R 775 log tmp public/system/`
+You should be careful that the user account running the application must have **write permission** on the following subdirectories:
+- log (application log file production.log)
+- tmp
+- public/system (file upload)
+
+`sudo chmod -R 755 log tmp public/system/`
 
 ## Step 9 : Run the application
 
