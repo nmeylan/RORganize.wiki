@@ -135,7 +135,15 @@ You should be careful that the user account running the application must have **
 
 `sudo chmod -R 755 log tmp public/system/`
 
-## Step 9 : Run the application
+## Step 11 : Create secrets.yml
+```touch config/secrets.yml```
+```vim config/secrets.yml```
+    
+    production:
+       secret_key_base: 'your_key # rake secret'
+       secret_token: 'your_token # rake secret'
+
+## Step 10 : Run the application
 
 Start delayed job (required to send emails, optional otherwise): `RAILS_ENV=production bin/delayed_job start`
 
